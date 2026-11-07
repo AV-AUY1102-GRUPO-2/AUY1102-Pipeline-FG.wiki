@@ -17,6 +17,7 @@ El proyecto ya usaba **Jest**, pero su salida mezcla los resultados con cientos 
 ## ⚙️ Cómo funciona el script
 
 ```mermaid
+%%{init: {"theme": "neutral"}}%%
 flowchart LR
     A["npm run test:report"] --> B["Ejecuta Jest<br/>con cobertura"]
     B --> C["Lee los resultados<br/>(JSON)"]

@@ -59,6 +59,7 @@ El código de salida fue **1**: un pipeline se habría detenido.
 ## 📊 Análisis
 
 ```mermaid
+%%{init: {"theme": "neutral"}}%%
 flowchart LR
     A["85<br/>todas las dependencias"] --> B["8<br/>solo producción"]
     B --> C["origen: chokidar y cosmiconfig<br/>(declaradas pero sin uso)"]

@@ -7,6 +7,7 @@
 GitHub Advanced Security reúne herramientas que revisan el repositorio **automáticamente**, sin que nadie tenga que acordarse de hacerlo.
 
 ```mermaid
+%%{init: {"theme": "neutral"}}%%
 flowchart TB
     R["📦 Repositorio"] --> D["🔔 Dependabot<br/>librerías con vulnerabilidades"]
     R --> S["🔑 Secret scanning<br/>contraseñas y tokens en el código"]
@@ -34,7 +35,7 @@ En el repositorio: **Settings → Advanced Security**. Se activaron:
 ## ✅ Resultados
 
 - **Dependabot ya está trabajando:** después de activarlo, abrió Pull Requests automáticos (#14 a #18) para actualizar librerías como husky, babel o eslint-plugin-prettier.
-- **Secret scanning:** 🔧 COMPLETAR: [encontró / no encontró] secretos.
+- **Secret scanning:** no encontró secretos (0 alertas abiertas y 0 cerradas). Los tokens que sí encontró SonarCloud no fueron detectados por GitHub, lo que muestra que conviene usar más de una herramienta.
 
 <details>
 <summary>🤔 <b>¿Por qué no aceptamos los Pull Requests de Dependabot?</b> (clic para ver)</summary>

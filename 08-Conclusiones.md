@@ -7,6 +7,7 @@
 Ninguna herramienta lo encontró todo. Cada una revisó una parte distinta del proyecto, y juntas dieron una visión mucho más completa.
 
 ```mermaid
+%%{init: {"theme": "neutral"}}%%
 flowchart TB
     Q["Calidad del software"]
     Q --> P["🧪 Pruebas unitarias + cobertura<br/>¿funciona? ¿cuánto se probó?"]
@@ -42,9 +43,9 @@ Las vulnerabilidades aparecen aunque el código no cambie: en un solo día, GitH
 
 ## 💬 Lo que aprendimos
 
-**José:** aprendí que una herramienta en verde no siempre significa que todo está bien. Las pruebas pasaban con menos de la mitad del código cubierto, y Secret scanning no detectó los tokens que sí encontró SonarCloud. Lo importante es combinar herramientas y leer sus resultados con criterio.
+**José:** Lo que más me costó es que GitHub en general es un poco enredoso: hay que estar constantemente buscando por todos lados del repo y de la organización, viendo detalle tras detalle. Sé que más adelante, cuando seamos profesionales, vamos a trabajar con esto y costará un poco, pero hay que practicar constantemente. No sabía que en GitHub el trabajo en equipo es en tiempo real. Para las personas que no venimos de un ambiente tecnológico, lidiar con estas herramientas es nuevo, y saber más de esto te nutre, a tal punto que ya te vas adaptando. Me gusta cómo se trabaja en GitHub: el entorno es enredoso, pero también entretenido. Hacer PR, revisar y aprobar es algo que se usa en los proyectos de trabajo en equipo, y me gusta trabajar en equipo.
 
-**Felipe:** 🔧 COMPLETAR [un párrafo con lo que aprendió Felipe].
+**Felipe:** Lo que más me costó fue modificar los archivos que estaban mal compartidos. Lo que no sabía y ahora sí es hacer PR y el proceso del merge. Y lo que me sirvió fue repasar lo aprendido en clase.
 
 ---
 ⬅️ [7 · Remediaciones](07-Remediaciones) · 🏠 [Inicio](Home) · 📖 [Glosario](Glosario)

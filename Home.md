@@ -1,11 +1,5 @@
 # 🚀 EP2 · Calidad y seguridad del software
 
-![Asignatura](https://img.shields.io/badge/AUY1102-Ciclo_de_Vida_del_Software-1f6feb)
-![Versión](https://img.shields.io/badge/versi%C3%B3n-1.2.0-2ea44f)
-![Jest](https://img.shields.io/badge/Jest-pruebas_unitarias-C21325?logo=jest&logoColor=white)
-![SonarCloud](https://img.shields.io/badge/SonarCloud-an%C3%A1lisis_est%C3%A1tico-F3702A?logo=sonarcloud&logoColor=white)
-![Snyk](https://img.shields.io/badge/Snyk-vulnerabilidades-4C4A73?logo=snyk&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-Advanced_Security-181717?logo=github&logoColor=white)
 
 **Integrantes:** José Yovera ([@joseyovera](https://github.com/joseyovera)) y Felipe ([@Felipexsi](https://github.com/Felipexsi)) · Duoc UC · Evaluación Parcial 2
 
@@ -20,6 +14,7 @@ Nuestra tarea fue dar los **primeros pasos de esa automatización**: medir la ca
 ## 🗺️ El recorrido completo
 
 ```mermaid
+%%{init: {"theme": "neutral"}}%%
 flowchart LR
     A["🍴 Fork del<br/>repositorio"] --> B["🧪 Parte 1<br/>Script de pruebas<br/>y cobertura"]
     B --> C["🛡️ Parte 2<br/>Análisis de<br/>seguridad"]
@@ -50,7 +45,7 @@ flowchart LR
 Nadie trabajó directo en `master`. Cada tarea tuvo su propia rama, terminó en un Pull Request y **el otro integrante la revisó y aprobó** antes del merge. Así el historial de GitHub muestra quién hizo cada cosa.
 
 ```mermaid
-%%{init: {"gitGraph": {"mainBranchName": "master"}}}%%
+%%{init: {"theme": "base", "themeVariables": {"git0": "#6e7781", "git1": "#8c959f", "git2": "#8c959f", "git3": "#8c959f", "git4": "#8c959f", "gitBranchLabel0": "#ffffff", "gitBranchLabel1": "#ffffff", "gitBranchLabel2": "#ffffff", "gitBranchLabel3": "#ffffff", "gitBranchLabel4": "#ffffff", "commitLabelBackground": "#f6f8fa"}, "gitGraph": {"mainBranchName": "master"}}}%%
 gitGraph
     commit id: "fork"
     branch feature/test-report
@@ -68,7 +63,7 @@ gitGraph
     branch fix/dockerfile-snyk
     commit id: "Dockerfile (Felipe)"
     checkout master
-    merge fix/dockerfile-snyk id: "PR ✔ José"
+    merge fix/dockerfile-snyk id: "PR #20 ✔ José"
 ```
 
 <details>

@@ -5,9 +5,10 @@
 La pauta pide **corregir al menos un problema** detectado por SonarCloud o Snyk. Hicimos una con cada herramienta, más las correcciones previas de octubre.
 
 ```mermaid
+%%{init: {"theme": "neutral"}}%%
 flowchart LR
     S["☁️ SonarCloud<br/>tokens expuestos<br/>(Blocker)"] --> J["🔧 José<br/>PR #19"]
-    K["🛡️ Snyk<br/>imagen node:14<br/>sin soporte"] --> F["🔧 Felipe<br/>PR del Dockerfile"]
+    K["🛡️ Snyk<br/>imagen node:14<br/>sin soporte"] --> F["🔧 Felipe<br/>PR #20"]
     Q["🔍 CodeQL<br/>inyección de código<br/>y contraseña en logs"] --> O["🔧 José<br/>octubre"]
 ```
 
@@ -32,9 +33,9 @@ Además, ambos archivos se agregaron al `.gitignore`, para que no vuelvan a subi
 
 ## 🐳 Remediación de Snyk: imagen de Docker
 
-> 👤 **Felipe** · Pull Request 🔧 COMPLETAR [#N], aprobado por José
+> 👤 **Felipe** · Pull Request #20, aprobado por José
 
-**Problema:** el `Dockerfile` usaba `node:14-alpine3.16`, una imagen sin soporte, con 🔧 COMPLETAR [N] vulnerabilidades según Snyk.
+**Problema:** el `Dockerfile` usaba `node:14-alpine3.16`, una imagen sin soporte, con 37 vulnerabilidades según Snyk.
 
 **Corrección:** Felipe editó el archivo directamente desde la página de GitHub, en la rama `fix/dockerfile-snyk`:
 
@@ -56,9 +57,9 @@ RUN npm version
 
 </details>
 
-**Resultado:** después del merge, Felipe volvió a analizar con **Retest now** y las vulnerabilidades bajaron de 🔧 COMPLETAR **[antes]** a **[después]**.
+**Resultado:** después del merge, Felipe volvió a analizar con **Retest now** y las vulnerabilidades bajaron de **37 a solo 1**: la crítica y las 14 altas desaparecieron. La única que queda es de severidad baja, en la librería `zlib` (CVE-2026-4738), sin exploit conocido; se corrige con la versión 1.4 de zlib, que llegará cuando se vuelva a construir la imagen con una versión más nueva de `node:24-alpine`.
 
-![Captura F6](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/master/evidencias/captura-F06-snyk-dockerfile-despues.png?raw=true)
+![Captura F6](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/master/evidencias/captura-F06-snyk-dockerfile-despues.jpg?raw=true)
 *Captura F6 - Vulnerabilidades del Dockerfile después de la remediación*
 
 ## 🗓️ Remediaciones previas (octubre)
