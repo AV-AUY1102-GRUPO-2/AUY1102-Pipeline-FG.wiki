@@ -73,7 +73,7 @@ gitGraph
 2. Antes de empezar, actualizar `master` con `git pull origin master`.
 3. Cada rama termina en un Pull Request, con el compañero (y la profesora) como revisores.
 4. Después del merge, la rama se borra.
-5. Las evidencias se guardan en la carpeta [`evidencias/`](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/tree/master/evidencias): las de José empiezan con **J** y las de Felipe con **F**.
+5. Las evidencias se guardan en la carpeta [`evidencias/`](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/tree/main/evidencias): las de José empiezan con **J** y las de Felipe con **F**.
 
 </details>
 
