@@ -29,7 +29,7 @@ En el repositorio: **Settings → Advanced Security**. Se activaron:
 
 **Code scanning (CodeQL) no se modificó**, porque ya funcionaba mediante el archivo `.github/workflows/codeql.yml`, que analiza el código en cada push y en cada Pull Request. Por eso los PRs de este proyecto muestran los checks de CodeQL.
 
-![Captura F1](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/master/evidencias/captura-F01-advanced-security-config.jpeg?raw=true)
+![Captura F1](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/captura-F01-advanced-security-config.jpeg?raw=true)
 *Captura F1 - Configuración de GitHub Advanced Security*
 
 ## ✅ Resultados
