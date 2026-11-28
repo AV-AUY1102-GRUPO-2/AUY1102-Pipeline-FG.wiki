@@ -18,7 +18,7 @@ Se trabajó desde un **Codespace**, en la rama `feature/npm-audit`.
 npm audit
 ```
 
-![Captura J4](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/master/evidencias/captura-J04-npm-audit-total.png?raw=true)
+![Captura J4](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/captura-J04-npm-audit-total.png?raw=true)
 *Captura J4 - npm audit sobre todas las dependencias*
 
 Resultado: **85 vulnerabilidades** (28 altas, 46 moderadas y 11 bajas), sin críticas.
@@ -31,7 +31,7 @@ npm audit --omit=dev
 
 `--omit=dev` deja fuera las herramientas de desarrollo, como Jest o ESLint, que no viajan con el programa.
 
-![Captura J5](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/master/evidencias/captura-J05-npm-audit-produccion.png?raw=true)
+![Captura J5](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/captura-J05-npm-audit-produccion.png?raw=true)
 *Captura J5 - npm audit solo sobre dependencias de producción*
 
 Resultado: **solo 8** (5 altas y 3 moderadas). Las otras 77 están en herramientas de desarrollo.
@@ -51,7 +51,7 @@ npm run audit:ci
 echo $?
 ```
 
-![Captura J6](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/master/evidencias/captura-J06-npm-audit-ci.png?raw=true)
+![Captura J6](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/captura-J06-npm-audit-ci.png?raw=true)
 *Captura J6 - audit:ci termina con código de salida 1*
 
 El código de salida fue **1**: un pipeline se habría detenido.
