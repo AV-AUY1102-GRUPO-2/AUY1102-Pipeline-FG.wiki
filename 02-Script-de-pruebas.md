@@ -31,7 +31,7 @@ flowchart LR
 
 ## 🛠️ Paso a paso
 
-1. Se creó el archivo [`scripts/test-report.js`](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/master/scripts/test-report.js).
+1. Se creó el archivo [`scripts/test-report.js`](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/scripts/test-report.js).
 2. Se agregó el comando en `package.json`:
 
     ```json
@@ -58,7 +58,7 @@ flowchart LR
 
 ## ✅ Resultado
 
-![Captura J1](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/master/evidencias/captura-J01-script-test-report.png?raw=true)
+![Captura J1](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/captura-J01-script-test-report.png?raw=true)
 *Captura J1 - Ejecución del script test:report*
 
 - **Pruebas:** 10 archivos y 18 pruebas, todas en verde.
@@ -70,14 +70,14 @@ flowchart LR
 
 Como todas las pruebas pasaban, para demostrar que el script **sí detecta fallas** se creó temporalmente una prueba rota a propósito (`expect(1 + 1).toBe(3)`), y luego se borró.
 
-![Captura J2](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/master/evidencias/captura-J02-script-detecta-falla.png?raw=true)
+![Captura J2](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/captura-J02-script-detecta-falla.png?raw=true)
 *Captura J2 - El script detecta una prueba que falla*
 
 El script mostró la prueba fallida con **Expected: 3** y **Received: 2**.
 
 ## 🤝 Revisión del compañero
 
-![Captura J3](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/master/evidencias/captura-J03-pr12-aprobado-y-merge.png?raw=true)
+![Captura J3](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/captura-J03-pr12-aprobado-y-merge.png?raw=true)
 *Captura J3 - Pull Request #12 aprobado por Felipe y unido a master*
 
 > ✅ **Lo aprendido:** que todas las pruebas pasen **no significa** que el código esté bien probado. Aquí pasaban las 18, pero cubrían menos de la mitad del código. La cobertura muestra **dónde faltan pruebas**.
