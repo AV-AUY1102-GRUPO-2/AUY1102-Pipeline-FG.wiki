@@ -59,7 +59,7 @@ RUN npm version
 
 **Resultado:** después del merge, Felipe volvió a analizar con **Retest now** y las vulnerabilidades bajaron de **37 a solo 1**: la crítica y las 14 altas desaparecieron. La única que queda es de severidad baja, en la librería `zlib` (CVE-2026-4738), sin exploit conocido; se corrige con la versión 1.4 de zlib, que llegará cuando se vuelva a construir la imagen con una versión más nueva de `node:24-alpine`.
 
-![Captura F6](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/master/evidencias/captura-F06-snyk-dockerfile-despues.jpg?raw=true)
+![Captura F6](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/captura-F06-snyk-dockerfile-despues.jpg?raw=true)
 *Captura F6 - Vulnerabilidades del Dockerfile después de la remediación*
 
 ## 🗓️ Remediaciones previas (octubre)
