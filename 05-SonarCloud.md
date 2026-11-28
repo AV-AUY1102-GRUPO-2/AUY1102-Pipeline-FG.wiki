@@ -19,7 +19,7 @@ SonarCloud analiza el código **sin ejecutarlo** (análisis estático) y le pone
 
 ## 📊 Resultados
 
-![Captura F2](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/master/evidencias/captura-F02-sonarcloud-overview.jpeg?raw=true)
+![Captura F2](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/captura-F02-sonarcloud-overview.jpeg?raw=true)
 *Captura F2 - Resumen del análisis de SonarCloud*
 
 ```
@@ -40,7 +40,7 @@ SonarCloud analiza el código **sin ejecutarlo** (análisis estático) y le pone
 
 </details>
 
-![Captura F3](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/master/evidencias/captura-F03-sonarcloud-issues.jpeg?raw=true)
+![Captura F3](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/captura-F03-sonarcloud-issues.jpeg?raw=true)
 *Captura F3 - Lista de problemas de seguridad*
 
 Los dos problemas más graves, de nivel **Blocker**, eran **tokens de GitHub escritos en el código**: uno en `.npmrc` y otro en `credentials.yml`. Un token es como una contraseña: si queda en un repositorio público, cualquiera puede usarlo.
@@ -55,7 +55,7 @@ Otros problemas detectados:
 
 José eliminó ambos tokens en el Pull Request [#19](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/pull/19), aprobado por Felipe. El detalle está en [Remediaciones](07-Remediaciones).
 
-![Captura J7](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/master/evidencias/captura-J07-pr19-sonarcloud-aprobado.png?raw=true)
+![Captura J7](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/captura-J07-pr19-sonarcloud-aprobado.png?raw=true)
 *Captura J7 - SonarCloud revisa el PR #19: Quality Gate passed, aprobado por Felipe*
 
 > ✅ **Lo aprendido:** SonarCloud encontró los tokens que **Secret scanning no detectó**. Cada herramienta ve cosas distintas, y por eso se combinan.
