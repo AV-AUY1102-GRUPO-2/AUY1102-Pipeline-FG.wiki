@@ -1,1 +1,1 @@
-<sub>AUY1102 Ciclo de Vida del Software · Evaluación Parcial 2 · José Yovera y Felipe · Duoc UC · Repositorio: [AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG)</sub>
+<sub>AUY1102 Ciclo de Vida del Software · Evaluaciones Parciales 2 y 3 · José Yovera y Felipe · Duoc UC · Repositorio: [AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG)</sub>

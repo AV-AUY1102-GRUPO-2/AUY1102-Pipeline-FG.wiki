@@ -1,7 +1,32 @@
-# 🚀 EP2 · Calidad y seguridad del software
+# AUY1102 · Ciclo de Vida del Software
+
+**Integrantes:** Jose Yovera ([@joseyovera](https://github.com/joseyovera)) y Felipe ([@Felipexsi](https://github.com/Felipexsi)) · Duoc UC
+
+Esta wiki documenta las dos evaluaciones del ramo sobre el mismo repositorio. La **EP3** construye un pipeline CI/CD completo sobre lo que se midió en la **EP2**.
+
+## EP3 · Pipeline CI/CD con Docker y seguridad
+
+Un workflow de GitHub Actions que construye la imagen de Docker, ejecuta las pruebas unitarias dentro del contenedor, revisa el código y la imagen con SonarCloud, Snyk, GitHub Advanced Security y Docker Scout, y publica en Docker Hub **solo si todos los controles pasan**.
+
+**Ruta del workflow:** [`.github/workflows/ci.yml`](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/.github/workflows/ci.yml) · **Imagen:** [joseyovera/auy1102-pipeline](https://hub.docker.com/r/joseyovera/auy1102-pipeline) · **Informe:** [INFORME-EP3.md](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/INFORME-EP3.md)
+
+1. [Resumen del pipeline](EP3-01-Resumen-del-pipeline) · Jose y Felipe
+2. [Dockerfile multietapa](EP3-02-Dockerfile-multietapa) · Jose
+3. [Workflow, disparadores y secretos](EP3-03-Workflow-y-disparadores) · Jose y Felipe
+4. [Build, pruebas en contenedor y publicación](EP3-04-Build-pruebas-y-publicacion) · Jose
+5. [SonarCloud y Snyk](EP3-05-SonarCloud-y-Snyk) · Felipe y Jose
+6. [GitHub Advanced Security](EP3-06-GitHub-Advanced-Security) · Felipe y Jose
+7. [Docker Scout](EP3-07-Docker-Scout) · Jose
+8. [Barrera de despliegue y entrega final](EP3-08-Barrera-y-entrega-final) · Jose y Felipe
+9. [Problemas encontrados y soluciones](EP3-09-Problemas-y-soluciones) · Jose y Felipe
+
+Empieza aquí: [EP3 · 1 · Resumen del pipeline](EP3-01-Resumen-del-pipeline)
+
+---
+
+## EP2 · Calidad y seguridad del software
 
 
-**Integrantes:** José Yovera ([@joseyovera](https://github.com/joseyovera)) y Felipe ([@Felipexsi](https://github.com/Felipexsi)) · Duoc UC · Evaluación Parcial 2
 
 ## 🏢 El caso: Integration Solutions
 
