@@ -20,7 +20,7 @@ Un pipeline casi nunca funciona a la primera. Esta página reúne los problemas 
 
 **Problema:** Docker Scout encontró 12 vulnerabilidades en la imagen. Después de corregirlas quedó 1 alta en musl, que todavía no tiene versión corregida.
 
-**Solución (Jose, PR #26 y #31):** se limpió la imagen y la barrera quedó en críticas, informando las altas. El detalle está en la [página 7](EP3-07-Docker-Scout).
+**Solución (Jose, PR #26 y #31):** se limpió la imagen y la barrera quedó en críticas, informando las altas. El detalle está en la [página 7](EP3-‐-07-Docker-Scout).
 
 ## 4. CodeQL no encontraba su archivo de resultados
 
@@ -60,7 +60,7 @@ flowchart TB
 
 **Problema:** al revisar el pipeline contra la pauta, notamos que GHAS tenía análisis de código y de dependencias, pero nada que buscara secretos dentro del pipeline.
 
-**Solución (Jose, PR #36):** se agregó el job de TruffleHog, explicado en la [página 6](EP3-06-GitHub-Advanced-Security).
+**Solución (Jose, PR #36):** se agregó el job de TruffleHog, explicado en la [página 6](EP3-‐-06-GitHub-Advanced-Security).
 
 ## 8. Ejecuciones canceladas
 
@@ -69,4 +69,4 @@ flowchart TB
 **Explicación:** no es un error. Por la regla de concurrencia, cuando dos cambios llegan seguidos a la misma rama, GitHub cancela la ejecución vieja y deja solo la más reciente. Pasó, por ejemplo, cuando el PR #33 se fusionó mientras todavía corría el pipeline del PR #32.
 
 ---
-Anterior: [8 · Barrera y entrega final](EP3-08-Barrera-y-entrega-final) · [Inicio](Home)
+Anterior: [8 · Barrera y entrega final](EP3-‐-08-Barrera-y-entrega-final) · [Inicio](Home)

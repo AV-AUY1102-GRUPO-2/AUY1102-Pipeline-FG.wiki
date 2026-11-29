@@ -16,8 +16,13 @@ El resultado fue:
 - **Publicar en Docker Hub en gris:** el job se omitió y **no se publicó ninguna imagen**.
 - Los demás controles siguieron en verde, porque cada uno revisa algo distinto.
 
-![Evidencia 11](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/ep3/Evidencia%2011%20pipeline%20bloquea%20el%20despliegue.png?raw=true)
-*Evidencia 11 · Pipeline bloquea el despliegue*
+<p align="center">
+  <img src="https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/ep3/Evidencia%2013%20pipeline%20bloquea%20el%20despliegue.png?raw=true" alt="Evidencia 13">
+  <br>
+  <em>Evidencia 13 · Pipeline bloquea el despliegue</em>
+</p>
+
+<br>
 
 Es exactamente lo que pide la pauta: un problema de seguridad **detiene el despliegue de forma automática**, sin que nadie tenga que estar mirando. Después de corregir el XSS (PR #34), el pipeline volvió a pasar y la imagen se publicó.
 
@@ -37,13 +42,23 @@ El PR #29 lleva todo el trabajo de develop a main. Como es un Pull Request a mai
 
 "Publicar en Docker Hub" aparece en gris también aquí, y es lo correcto: en un Pull Request el pipeline solo inspecciona; la publicación ocurre solamente con el push a develop.
 
-![Evidencia 12](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/ep3/Evidencia%2012%20PR%2029%20con%20todos%20los%20controles%20en%20verde.png?raw=true)
-*Evidencia 12 · PR 29 con todos los controles en verde*
+<p align="center">
+  <img src="https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/ep3/Evidencia%2014%20PR%2029%20con%20todos%20los%20controles%20en%20verde.png?raw=true" alt="Evidencia 14">
+  <br>
+  <em>Evidencia 14 · PR 29 con todos los controles en verde</em>
+</p>
+
+<br>
 
 Con todo aprobado, Felipe hizo el merge: **28 commits de develop entraron a main**.
 
-![Evidencia 13](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/ep3/Evidencia%2013%20PR%2029%20fusionado%20en%20main.png?raw=true)
-*Evidencia 13 · PR 29 fusionado en main*
+<p align="center">
+  <img src="https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/ep3/Evidencia%2015%20PR%2029%20fusionado%20en%20main.png?raw=true" alt="Evidencia 15">
+  <br>
+  <em>Evidencia 15 · PR 29 fusionado en main</em>
+</p>
+
+<br>
 
 ## Entrega
 
@@ -54,8 +69,13 @@ Con todo aprobado, Felipe hizo el merge: **28 commits de develop entraron a main
 
 El repositorio es un *fork* del repositorio público de Duoc UC. GitHub hace públicos automáticamente los forks de repositorios públicos y no permite cambiar su visibilidad; por eso el botón *Change visibility* aparece desactivado en la configuración, pero el repositorio ya tiene la etiqueta **Public**.
 
-![Evidencia 14](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/ep3/Evidencia%2014%20repositorio%20publico.png?raw=true)
-*Evidencia 14 · Repositorio publico*
+<p align="center">
+  <img src="https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/ep3/Evidencia%2016%20repositorio%20publico.png?raw=true" alt="Evidencia 16">
+  <br>
+  <em>Evidencia 16 · Repositorio publico</em>
+</p>
+
+<br>
 
 ---
-Anterior: [7 · Docker Scout](EP3-07-Docker-Scout) · [Inicio](Home) · Siguiente: [9 · Problemas y soluciones](EP3-09-Problemas-y-soluciones)
+Anterior: [7 · Docker Scout](EP3-‐-07-Docker-Scout) · [Inicio](Home) · Siguiente: [9 · Problemas y soluciones](EP3-‐-09-Problemas-y-soluciones)

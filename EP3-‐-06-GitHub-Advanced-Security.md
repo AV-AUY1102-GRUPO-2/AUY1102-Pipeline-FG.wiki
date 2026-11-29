@@ -32,8 +32,13 @@ Es como un **guardia en la entrada** que revisa a cada persona nueva que quiere 
 
 **Resultado en el PR #29:** 0 paquetes vulnerables, 0 licencias incompatibles y 0 licencias desconocidas.
 
-![Evidencia 8](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/ep3/Evidencia%208%20CodeQL%20y%20Dependency%20review.png?raw=true)
-*Evidencia 8 · CodeQL y Dependency review*
+<p align="center">
+  <img src="https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/ep3/Evidencia%2009%20CodeQL%20y%20Dependency%20review.png?raw=true" alt="Evidencia 09">
+  <br>
+  <em>Evidencia 09 · CodeQL y Dependency review</em>
+</p>
+
+<br>
 
 El aviso de **OpenSSF Scorecard** que aparece en el resumen no es una vulnerabilidad. Es una nota informativa sobre las prácticas de mantenimiento de algunas librerías externas, por ejemplo si sus autores usan revisión de código, y no bloquea el pipeline.
 
@@ -63,8 +68,13 @@ Elegimos TruffleHog porque Gitleaks, la otra opción conocida, exige una licenci
 
 **Resultado:** `verified_secrets: 0` y `unverified_secrets: 0`.
 
-![Evidencia 9](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/ep3/Evidencia%209%20secret%20scanning%20sin%20secretos.png?raw=true)
-*Evidencia 9 · Secret scanning sin secretos*
+<p align="center">
+  <img src="https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/ep3/Evidencia%2010%20secret%20scanning%20sin%20secretos.png?raw=true" alt="Evidencia 10">
+  <br>
+  <em>Evidencia 10 · Secret scanning sin secretos</em>
+</p>
+
+<br>
 
 ---
-Anterior: [5 · SonarCloud y Snyk](EP3-05-SonarCloud-y-Snyk) · [Inicio](Home) · Siguiente: [7 · Docker Scout](EP3-07-Docker-Scout)
+Anterior: [5 · SonarCloud y Snyk](EP3-‐-05-SonarCloud-y-Snyk) · [Inicio](Home) · Siguiente: [7 · Docker Scout](EP3-‐-07-Docker-Scout)

@@ -31,7 +31,7 @@ flowchart LR
 
 - **Usuario sin privilegios:** la imagen se ejecuta con `USER node` y no como root. Si alguien lograra entrar al contenedor, no tendría permisos de administrador.
 - **Paquetes de Alpine actualizados:** `apk upgrade` actualiza las librerías del sistema, como zlib, openssl y musl.
-- **Sin npm, corepack ni yarn:** después de instalar las dependencias, se borran estas herramientas, porque para ejecutar el programa basta con `node`. Menos programas significa menos vulnerabilidades posibles. Este cambio (PR #26) se hizo porque Docker Scout encontró 12 vulnerabilidades en la imagen, parte de ellas dentro de esas herramientas (ver [página 7](EP3-07-Docker-Scout)).
+- **Sin npm, corepack ni yarn:** después de instalar las dependencias, se borran estas herramientas, porque para ejecutar el programa basta con `node`. Menos programas significa menos vulnerabilidades posibles. Este cambio (PR #26) se hizo porque Docker Scout encontró 12 vulnerabilidades en la imagen, parte de ellas dentro de esas herramientas (ver [página 7](EP3-‐-07-Docker-Scout)).
 - **`.dockerignore`:** evita copiar a la imagen carpetas que no corresponden, como `node_modules`, `.git`, `.github`, `evidencias`, los documentos `.md` y archivos con credenciales como `.npmrc` y `.env`.
 
 El resultado es una imagen de **alrededor de 63 MB**, frente a unos 281 MB de la imagen de pruebas.
@@ -62,8 +62,13 @@ El proyecto es una librería y no un servidor, por eso el comando final solo com
 
 ## Evidencia
 
-![Evidencia 1](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/ep3/Evidencia%201%20Dockerfile%20multietapa.png?raw=true)
-*Evidencia 1 · Dockerfile multietapa*
+<p align="center">
+  <img src="https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/ep3/Evidencia%2001%20Dockerfile%20multietapa.png?raw=true" alt="Evidencia 01">
+  <br>
+  <em>Evidencia 01 · Dockerfile multietapa</em>
+</p>
+
+<br>
 
 ---
-Anterior: [1 · Resumen del pipeline](EP3-01-Resumen-del-pipeline) · [Inicio](Home) · Siguiente: [3 · Workflow y disparadores](EP3-03-Workflow-y-disparadores)
+Anterior: [1 · Resumen del pipeline](EP3-‐-01-Resumen-del-pipeline) · [Inicio](Home) · Siguiente: [3 · Workflow y disparadores](EP3-‐-03-Workflow-y-disparadores)

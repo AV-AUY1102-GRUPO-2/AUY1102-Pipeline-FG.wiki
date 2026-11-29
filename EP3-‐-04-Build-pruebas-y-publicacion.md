@@ -23,8 +23,13 @@ La opción `-v` conecta una carpeta de la máquina con el contenedor, para sacar
 
 **Resultado:** 11 archivos de prueba y **31 pruebas aprobadas**, incluidas las 13 pruebas que Felipe escribió para el código corregido de `src/quality`.
 
-![Evidencia 3](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/ep3/Evidencia%203%20pruebas%20unitarias%20dentro%20del%20contenedor.png?raw=true)
-*Evidencia 3 · Pruebas unitarias dentro del contenedor*
+<p align="center">
+  <img src="https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/ep3/Evidencia%2004%20pruebas%20unitarias%20dentro%20del%20contenedor.png?raw=true" alt="Evidencia 04">
+  <br>
+  <em>Evidencia 04 · Pruebas unitarias dentro del contenedor</em>
+</p>
+
+<br>
 
 ## Paso 3: publicar en Docker Hub
 
@@ -53,13 +58,23 @@ Imagen publicada: **[joseyovera/auy1102-pipeline](https://hub.docker.com/r/josey
 
 La ejecución completa del pipeline en develop, con todos los controles en verde y la publicación realizada:
 
-![Evidencia 4](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/ep3/Evidencia%204%20pipeline%20develop%20todo%20en%20verde.png?raw=true)
-*Evidencia 4 · Pipeline develop todo en verde*
+<p align="center">
+  <img src="https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/ep3/Evidencia%2005%20pipeline%20develop%20todo%20en%20verde.png?raw=true" alt="Evidencia 05">
+  <br>
+  <em>Evidencia 05 · Pipeline develop todo en verde</em>
+</p>
+
+<br>
 
 La imagen en Docker Hub, con la etiqueta `develop` y un tamaño comprimido cercano a 63 MB:
 
-![Evidencia 5](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/ep3/Evidencia%205%20imagen%20publicada%20en%20Docker%20Hub.png?raw=true)
-*Evidencia 5 · Imagen publicada en Docker Hub*
+<p align="center">
+  <img src="https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/ep3/Evidencia%2006%20imagen%20publicada%20en%20Docker%20Hub.png?raw=true" alt="Evidencia 06">
+  <br>
+  <em>Evidencia 06 · Imagen publicada en Docker Hub</em>
+</p>
+
+<br>
 
 ---
-Anterior: [3 · Workflow y disparadores](EP3-03-Workflow-y-disparadores) · [Inicio](Home) · Siguiente: [5 · SonarCloud y Snyk](EP3-05-SonarCloud-y-Snyk)
+Anterior: [3 · Workflow y disparadores](EP3-‐-03-Workflow-y-disparadores) · [Inicio](Home) · Siguiente: [5 · SonarCloud y Snyk](EP3-‐-05-SonarCloud-y-Snyk)

@@ -81,14 +81,14 @@ gitGraph
 ## Páginas de esta sección
 
 1. **Resumen del pipeline** (esta página)
-2. [Dockerfile multietapa](EP3-02-Dockerfile-multietapa)
-3. [Workflow, disparadores y secretos](EP3-03-Workflow-y-disparadores)
-4. [Build, pruebas en contenedor y publicación](EP3-04-Build-pruebas-y-publicacion)
-5. [SonarCloud y Snyk](EP3-05-SonarCloud-y-Snyk)
-6. [GitHub Advanced Security](EP3-06-GitHub-Advanced-Security)
-7. [Docker Scout](EP3-07-Docker-Scout)
-8. [Barrera de despliegue y entrega final](EP3-08-Barrera-y-entrega-final)
-9. [Problemas encontrados y soluciones](EP3-09-Problemas-y-soluciones)
+2. [Dockerfile multietapa](EP3-‐-02-Dockerfile-multietapa)
+3. [Workflow, disparadores y secretos](EP3-‐-03-Workflow-y-disparadores)
+4. [Build, pruebas en contenedor y publicación](EP3-‐-04-Build-pruebas-y-publicacion)
+5. [SonarCloud y Snyk](EP3-‐-05-SonarCloud-y-Snyk)
+6. [GitHub Advanced Security](EP3-‐-06-GitHub-Advanced-Security)
+7. [Docker Scout](EP3-‐-07-Docker-Scout)
+8. [Barrera de despliegue y entrega final](EP3-‐-08-Barrera-y-entrega-final)
+9. [Problemas encontrados y soluciones](EP3-‐-09-Problemas-y-soluciones)
 
 ---
-[Inicio](Home) · Siguiente: [2 · Dockerfile multietapa](EP3-02-Dockerfile-multietapa)
+[Inicio](Home) · Siguiente: [2 · Dockerfile multietapa](EP3-‐-02-Dockerfile-multietapa)

@@ -24,8 +24,13 @@ La configuración del proyecto está en [`sonar-project.properties`](https://git
 
 **Lo que pasó:** en el primer Pull Request a main, SonarCloud reprobó el Quality Gate con una nota **E en seguridad** del código nuevo. La causa era el mismo problema de XSS que encontró Snyk (ver abajo). Después de corregirlo, el Quality Gate quedó **aprobado** con 0 problemas nuevos, 0 *security hotspots* y **98,8 % de cobertura** en el código nuevo.
 
-![Evidencia 6](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/ep3/Evidencia%206%20SonarCloud%20Quality%20Gate%20aprobado.png?raw=true)
-*Evidencia 6 · SonarCloud Quality Gate aprobado*
+<p align="center">
+  <img src="https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/ep3/Evidencia%2007%20SonarCloud%20Quality%20Gate%20aprobado.png?raw=true" alt="Evidencia 07">
+  <br>
+  <em>Evidencia 07 · SonarCloud Quality Gate aprobado</em>
+</p>
+
+<br>
 
 ## Snyk
 
@@ -42,10 +47,15 @@ Snyk se ejecuta en dos pasos, cada uno con su propio nivel de exigencia:
 1. **Snyk Code** revisa nuestro propio código buscando patrones inseguros, y detiene el pipeline ante cualquier problema **alto o crítico**.
 2. **Snyk Open Source** revisa las librerías que usa el proyecto en producción (`--prod`) y lo detiene ante problemas **críticos**.
 
-**Lo que pasó:** Snyk Code encontró al principio dos problemas altos en `src/`: una clave de API escrita directamente en el código y un **Cross-Site Scripting (XSS)** en `src/quality/insecure-1-object.ts`. La clave se movió a una variable de entorno, enviada en la cabecera `Authorization`. El XSS costó tres intentos, explicados en la [página 9](EP3-09-Problemas-y-soluciones). La solución final fue responder en formato JSON en vez de HTML.
+**Lo que pasó:** Snyk Code encontró al principio dos problemas altos en `src/`: una clave de API escrita directamente en el código y un **Cross-Site Scripting (XSS)** en `src/quality/insecure-1-object.ts`. La clave se movió a una variable de entorno, enviada en la cabecera `Authorization`. El XSS costó tres intentos, explicados en la [página 9](EP3-‐-09-Problemas-y-soluciones). La solución final fue responder en formato JSON en vez de HTML.
 
-![Evidencia 7](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/ep3/Evidencia%207%20Snyk%20sin%20vulnerabilidades%20altas.png?raw=true)
-*Evidencia 7 · Snyk sin vulnerabilidades altas*
+<p align="center">
+  <img src="https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/ep3/Evidencia%2008%20Snyk%20sin%20vulnerabilidades%20altas.png?raw=true" alt="Evidencia 08">
+  <br>
+  <em>Evidencia 08 · Snyk sin vulnerabilidades altas</em>
+</p>
+
+<br>
 
 ## Qué se corrigió en el código
 
@@ -61,4 +71,4 @@ La carpeta `src/quality` trae ejemplos de código con errores a propósito. Para
 Felipe escribió 13 pruebas unitarias que comprueban cada una de estas correcciones.
 
 ---
-Anterior: [4 · Build, pruebas y publicación](EP3-04-Build-pruebas-y-publicacion) · [Inicio](Home) · Siguiente: [6 · GitHub Advanced Security](EP3-06-GitHub-Advanced-Security)
+Anterior: [4 · Build, pruebas y publicación](EP3-‐-04-Build-pruebas-y-publicacion) · [Inicio](Home) · Siguiente: [6 · GitHub Advanced Security](EP3-‐-06-GitHub-Advanced-Security)

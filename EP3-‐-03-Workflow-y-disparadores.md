@@ -61,11 +61,21 @@ GitHub muestra solo el nombre de cada secreto, nunca su valor, y lo oculta con a
 
 ## Evidencias
 
-![Evidencia 2](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/ep3/Evidencia%202%20disparadores%20del%20workflow.png?raw=true)
-*Evidencia 2 · Disparadores del workflow*
+<p align="center">
+  <img src="https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/ep3/Evidencia%2002%20disparadores%20del%20workflow.png?raw=true" alt="Evidencia 02">
+  <br>
+  <em>Evidencia 02 · Disparadores del workflow</em>
+</p>
 
-![Evidencia 15](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/ep3/Evidencia%2015%20secretos%20configurados%20en%20GitHub.png?raw=true)
-*Evidencia 15 · Secretos configurados en GitHub*
+<br>
+
+<p align="center">
+  <img src="https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/evidencias/ep3/Evidencia%2003%20secretos%20configurados%20en%20GitHub.png?raw=true" alt="Evidencia 03">
+  <br>
+  <em>Evidencia 03 · Secretos configurados en GitHub</em>
+</p>
+
+<br>
 
 ---
-Anterior: [2 · Dockerfile multietapa](EP3-02-Dockerfile-multietapa) · [Inicio](Home) · Siguiente: [4 · Build, pruebas y publicación](EP3-04-Build-pruebas-y-publicacion)
+Anterior: [2 · Dockerfile multietapa](EP3-‐-02-Dockerfile-multietapa) · [Inicio](Home) · Siguiente: [4 · Build, pruebas y publicación](EP3-‐-04-Build-pruebas-y-publicacion)
