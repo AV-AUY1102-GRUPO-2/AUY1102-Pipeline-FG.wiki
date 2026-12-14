@@ -2,6 +2,18 @@
 
 **[Inicio](Home)**
 
+**EFT · Ciclo de vida completo**
+- [1 · Resumen del ciclo](EFT-‐-01-Resumen-del-ciclo)
+- [2 · Ramas y versionado](EFT-‐-02-Ramas-y-versionado)
+- [3 · Integración continua con Docker](EFT-‐-03-Integracion-continua)
+- [4 · Calidad y seguridad](EFT-‐-04-Calidad-y-seguridad)
+- [5 · El pipeline falla y vuelve a pasar](EFT-‐-05-Falla-y-remediacion)
+- [6 · Despliegue continuo](EFT-‐-06-Despliegue-continuo)
+- [7 · Hotfix 1.3.1](EFT-‐-07-Hotfix)
+- [8 · Observaciones y cierre](EFT-‐-08-Observaciones-y-cierre)
+
+---
+
 **EP3 · Pipeline CI/CD**
 - [1 · Resumen del pipeline](EP3-‐-01-Resumen-del-pipeline)
 - [2 · Dockerfile multietapa](EP3-‐-02-Dockerfile-multietapa)

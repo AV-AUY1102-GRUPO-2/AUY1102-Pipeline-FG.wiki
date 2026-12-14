@@ -2,7 +2,26 @@
 
 **Integrantes:** Jose Yovera ([@joseyovera](https://github.com/joseyovera)) y Felipe ([@Felipexsi](https://github.com/Felipexsi)) · Duoc UC
 
-Esta wiki documenta las dos evaluaciones del ramo sobre el mismo repositorio. La **EP3** construye un pipeline CI/CD completo sobre lo que se midió en la **EP2**.
+Esta wiki documenta las tres evaluaciones del ramo sobre el mismo repositorio. La **EP2** midió la calidad y la seguridad del código, la **EP3** construyó un pipeline CI/CD completo y la **EFT** cierra el ciclo de vida con Git Flow, versionado semántico y despliegue continuo con aprobación.
+
+## EFT · Ciclo de vida completo con despliegue continuo
+
+Una estrategia de ramas Git Flow con main y develop protegidas, versionado semántico y un despliegue continuo que prueba la imagen final con pruebas de aceptación y solo llega a producción con una aprobación manual. Se demostró con un ciclo real: la release **1.3.0**, el hotfix **1.3.1** y un error intencional que el pipeline detuvo hasta que se corrigió.
+
+**Ruta del workflow:** [`.github/workflows/ci.yml`](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG/blob/main/.github/workflows/ci.yml) · **Imagen:** [joseyovera/auy1102-pipeline](https://hub.docker.com/r/joseyovera/auy1102-pipeline/tags) · **Informe:** [README del repositorio](https://github.com/AV-AUY1102-GRUPO-2/AUY1102-Pipeline-FG#readme)
+
+1. [Resumen del ciclo](EFT-‐-01-Resumen-del-ciclo) · Jose y Felipe
+2. [Ramas y versionado](EFT-‐-02-Ramas-y-versionado) · Jose
+3. [Integración continua con Docker](EFT-‐-03-Integracion-continua) · Jose
+4. [Calidad y seguridad](EFT-‐-04-Calidad-y-seguridad) · Jose
+5. [El pipeline falla y vuelve a pasar](EFT-‐-05-Falla-y-remediacion) · Jose
+6. [Despliegue continuo](EFT-‐-06-Despliegue-continuo) · Jose y Felipe
+7. [Hotfix 1.3.1](EFT-‐-07-Hotfix) · Jose y Felipe
+8. [Observaciones y cierre](EFT-‐-08-Observaciones-y-cierre) · Jose y Felipe
+
+Empieza aquí: [EFT · 1 · Resumen del ciclo](EFT-‐-01-Resumen-del-ciclo)
+
+---
 
 ## EP3 · Pipeline CI/CD con Docker y seguridad
 
